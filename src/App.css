@@ -1,0 +1,40 @@
+.tabs {
+  display: flex;
+  justify-content: center;
+  background-color: #333;
+  padding: 0.5rem;
+}
+
+.tabs button {
+  background: none;
+  border: none;
+  color: white;
+  padding: 0.7rem 1.2rem;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s;
+}
+
+.tabs button:hover {
+  background-color: #444;
+}
+
+.tabs .active {
+  background-color: darkorange;
+  border-radius: 5px;
+}
+
+.tab-content {
+  padding: 2rem;
+  border: 1px solid #ddd;
+  margin: 1rem;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+body {
+  overflow-y: auto;
+}
+
+.app-container {
+  min-height: 200vh;
+}

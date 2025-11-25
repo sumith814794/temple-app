@@ -1,0 +1,43 @@
+/* Fullscreen container */
+
+
+/* A-Frame scene styling */
+.virtual-tour-container a-scene {
+  height: 60%;
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+/* Disable scroll bars */
+body, html {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* Mobile compatibility */
+@media (max-width: 600px) {
+  .virtual-tour-container {
+    height: 100vh;
+  }
+}
+.navbar {
+  position: relative;
+  z-index: 10;
+}
+
+.virtual-tour-container {
+  z-index: 1;
+}
+.virtual-tour-container {
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;    /* Only the tour is non-scrollable */
+  position: relative;
+}
+
+body, html {
+  overflow-y: auto !important;  /* Whole website scrolls again */
+}
